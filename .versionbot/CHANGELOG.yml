@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update dependency lint-staged to v17.7.0
+      hash: de34235f33e1972c794f38a8dcc6f4df6c3ea914
+      body: |
+        Update lint-staged from 17.6.3 to 17.7.0
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+  version: 0.10.43
+  title: ""
+  date: 2026-12-12T01:13:45.132Z
+- commits:
     - subject: Update dependency prettier to v3.10.2
       hash: a073affe4352398975393ba932ee8c96f464180a
       body: |
