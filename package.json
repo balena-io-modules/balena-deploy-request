@@ -1,6 +1,6 @@
 {
   "name": "balena-deploy-request",
-  "version": "0.10.43",
+  "version": "0.10.44",
   "description": "A simple script for generating deploy requests along with release notes",
   "main": "src/index.js",
   "bin": {
@@ -36,6 +36,6 @@
     "prettier": "3.10.3"
   },
   "versionist": {
-    "publishedAt": "2026-12-12T01:13:45.187Z"
+    "publishedAt": "2026-12-19T01:01:17.268Z"
   }
 }

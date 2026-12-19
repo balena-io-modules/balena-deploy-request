@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update dependency prettier to v3.10.3
+      hash: af16108e5da1744a8ff4d9610762dd644992ec80
+      body: |
+        Update prettier from 3.10.2 to 3.10.3
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+  version: 0.10.44
+  title: ""
+  date: 2026-12-19T01:01:17.213Z
+- commits:
     - subject: Update dependency lint-staged to v17.7.0
       hash: de34235f33e1972c794f38a8dcc6f4df6c3ea914
       body: |
